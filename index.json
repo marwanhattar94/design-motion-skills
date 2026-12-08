@@ -7,7 +7,7 @@
  {
   "name": "21st-cli-use",
   "source": "https://github.com/21st-dev/skill",
-  "description": "Search, install and pull code from the 21st.dev catalog with the `21st` CLI (`@21st-dev/cli`): find React/shadcn components, themes and templates, print a component's code or a theme's CSS, install an item into the project, or generate a new component with 21st AI. Use whenever the user says \"search/find a component/theme on 21st\", \"install our team's Button\", \"add @user/slug\", \"pull that component's code\", \"найди компонент на 21st\", \"поставь наш компонент\", or wants to script catalog access from the shell/CI. Auto-activate when a project has a `components.json` — search 21st before hand-writing UI."
+  "description": "Find one component, theme or template on 21st.dev and fetch its code or install it, through the 21st MCP tools (`search`, `get_component`, `get_theme`) or the `21st` CLI (`@21st-dev/cli`). Use whenever the user asks to \"find a pricing section on 21st\", \"get that component's code\", \"install our team's Button\", \"add @user/slug\", \"найди компонент на 21st\", \"поставь наш компонент\", or wants to script catalog access from the shell or CI. This is the skill for a single lookup or install; use 21st-ui-explore only when the user wants several directions compared. Auto-activate when a project has a `components.json`: search 21st before hand-writing UI."
  },
  {
   "name": "21st-design-sync",
@@ -27,12 +27,22 @@
  {
   "name": "21st-ui-explore",
   "source": "https://github.com/21st-dev/skill",
-  "description": "Explore and compare multiple meaningfully different UI directions grounded in the current project's design system and 21st inspiration. Use when the user wants options, variants, concepts, a redesign direction, visual experimentation, or is unsure how a new interface should look. Trigger for requests such as \"show me three directions\", \"explore alternatives\", \"what could this page look like\", or \"generate variants\". Do not use for a straightforward implementation with an already-selected direction."
+  "description": "Explore and compare multiple meaningfully different UI directions grounded in the current project's design system and 21st inspiration. Use when the user wants options, variants, concepts, a redesign direction, visual experimentation, or is unsure how a new interface should look. Trigger for requests such as \"show me three directions\", \"explore alternatives\", \"what could this page look like\", or \"generate variants\". Do not use for a straightforward implementation with an already-selected direction, or to find and fetch a single component (use 21st-cli-use)."
+ },
+ {
+  "name": "21st-ui-reference",
+  "source": "https://github.com/21st-dev/skill",
+  "description": "Research how real interfaces solve a UI problem on 21st before designing or changing any screen, section or component, then build from what the references agree on and cite them. Use at the start of UI work and whenever a visual or layout decision needs evidence instead of taste. Trigger for requests such as \"find references\", \"how do others do this\", \"show me examples\", \"what does a good pricing section look like\", \"check 21st first\", or any design task where no reference has been looked at yet. Use 21st-ui-explore to compare several directions and 21st-ui-build to implement a chosen one."
  },
  {
   "name": "21st-ui-review",
   "source": "https://github.com/21st-dev/skill",
   "description": "Review existing UI against the project's design context, accessibility expectations, responsive behavior, interaction quality, and high-confidence production rules. Use for UI audits, design QA, frontend review, accessibility review, consistency checks, or requests to find and safely fix visual defects. Trigger for requests such as \"review this UI\", \"audit this page\", \"find design issues\", \"check responsiveness\", or \"fix obvious UX problems\". Use 21st-ui-build when the request is primarily to create new UI."
+ },
+ {
+  "name": "21st-video",
+  "source": "https://github.com/21st-dev/skill",
+  "description": "Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. Use when the user asks for a video, says \"make a launch video for this repo\", \"edit this video\", or points to a selected layer in the 21st video editor. Requires the 21st MCP server."
  },
  {
   "name": "animate",
