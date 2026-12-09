@@ -210,6 +210,11 @@
   "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff."
  },
  {
+  "name": "interrupt-ui",
+  "source": "https://github.com/emilkowalski/skills",
+  "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations."
+ },
+ {
   "name": "learn-taste",
   "source": "https://github.com/emilkowalski/skills",
   "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check."
