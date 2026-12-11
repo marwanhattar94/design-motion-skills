@@ -5,11 +5,11 @@ Copied from the repositories below under their licences; copyright stays with th
 | Source | Licence | Commit | Skills |
 |---|---|---|---|
 | https://github.com/greensock/gsap-skills | MIT | `aed9cfd` | gsap-core, gsap-frameworks, gsap-performance, gsap-plugins, gsap-react, gsap-scrolltrigger, gsap-timeline, gsap-utils |
-| https://github.com/pbakaus/impeccable | Apache-2.0 | `06493d7` | impeccable |
+| https://github.com/pbakaus/impeccable | Apache-2.0 | `bc91dce` | impeccable |
 | https://github.com/darkroomengineering/lenis | MIT | `5d74a65` | lenis |
 | https://github.com/DavidHDev/react-bits | MIT + Commons Clause | `c58b18c` | react-bits |
-| https://github.com/21st-dev/skill | Apache-2.0 | `52e87d8` | 21st-ai, 21st-cli-use, 21st-design-sync, 21st-registry, 21st-ui-build, 21st-ui-explore, 21st-ui-reference, 21st-ui-review, 21st-video |
-| https://github.com/heygen-com/hyperframes | Apache-2.0 | `221e7ce` | figma, hyperframes, hyperframes-cli, hyperframes-registry, media-use, remotion-to-hyperframes, reverse-any-video, slideshow, style-sampling, captions-overlay, changelog-video, cut-the-curve, motion-doctrine, oversized-cursor, seam-craft |
+| https://github.com/21st-dev/skill | Apache-2.0 | `03b8468` | 21st, 21st-ai, 21st-design-sync, 21st-registry, 21st-video |
+| https://github.com/heygen-com/hyperframes | Apache-2.0 | `150542e` | figma, hyperframes, hyperframes-cli, hyperframes-registry, media-use, remotion-to-hyperframes, reverse-any-video, slideshow, style-sampling, captions-overlay, changelog-video, cut-the-curve, motion-doctrine, oversized-cursor, seam-craft |
 | https://github.com/feitangyuan/onetake | PolyForm Noncommercial 1.0.0 | `10ca725` | onetake |
 | https://github.com/MegaTroll222/VOX-COLLAGE-BROLL | MIT | `2e9b8a9` | collage-broll-explainers |
 | https://github.com/JohnHeibel/ClaudeAnimationBase | MIT | `0ac8bf2` | claude-animation-base |
