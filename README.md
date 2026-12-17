@@ -65,7 +65,7 @@ Run `/plugin marketplace update` to pull new versions.
 
 | Skill | Use it for |
 |---|---|
-| `21st` | Find, show, create and check UI with 21st. Use before designing, building or changing any screen, section or component in a web project: `find` searches 12k+ React/shadcn components, themes, templates, real landing-page … |
+| `21st` | Use for `21st init` and setting up a local 21st project with its logo. Find, show, create and check UI with 21st. Use before designing, building or changing any screen, section or component in a web project: `find` searc… |
 | `21st-ai` | Generate and iterate on UI with 21st AI from the terminal via the `21st` CLI (`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the browser, edit any variant in place with a natural-language change, an… |
 | `21st-design-sync` | Look at the current project's design (its shadcn / Tailwind CSS variables and color tokens) and publish it to the 21st.dev community as a shareable theme, using `21st publish-theme`. Use when the user says "publish my th… |
 | `21st-registry` | Publish your own work to 21st.dev and manage it from the terminal with the `21st` CLI (`@21st-dev/cli`): publish a React component to a team library, publish a CSS theme or a template listing, edit / unpublish / delete y… |
