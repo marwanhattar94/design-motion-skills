@@ -2,12 +2,7 @@
  {
   "name": "21st",
   "source": "https://github.com/21st-dev/skill",
-  "description": "Use for `21st init` and setting up a local 21st project with its logo. Find, show, create and check UI with 21st. Use before designing, building or changing any screen, section or component in a web project: `find` searches 12k+ React/shadcn components, themes, templates, real landing-page sections and logos and fetches code; `show` puts a few options in front of the user to pick; `create` drafts new UI with 21st AI or starts an editable video; `check` reviews UI code against one shared design rule set. Trigger for \"find a pricing section\", \"how do others do this\", \"show me options\", \"build this page\", \"generate a hero with 21st AI\", \"make a launch video\", \"review this UI\", \"add a logo\", \"найди компонент на 21st\", \"покажи варианты\", \"сгенерируй\", \"проверь UI\", or when a project has a `components.json` and nobody has looked for a reference yet. `more` reaches every other 21st tool (bookmarks, teams, publishing, usage)."
- },
- {
-  "name": "21st-ai",
-  "source": "https://github.com/21st-dev/skill",
-  "description": "Generate and iterate on UI with 21st AI from the terminal via the `21st` CLI (`@21st-dev/cli`): sketch a UI from a prompt, preview the variants in the browser, edit any variant in place with a natural-language change, and pull the final code into the project. Use whenever the user wants to BUILD / SKETCH new UI (\"sketch a pricing page\", \"generate a hero with 21st\", \"make me a <X> section\"), ITERATE on a generated draft (\"edit the third variant\", \"add a toggle to that take\"), or GRAB the code of a draft (\"pull that variant's code\", \"сгенери UI на 21st\", \"поправь третий вариант\", \"забери код того наброска\"). For finding/installing existing components use the `21st` skill; to publish your own, `21st-registry`."
+  "description": "Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, keep a project's Taste, and set a project up with `21st init`. Use before designing, building or changing any screen, section or component in a web or app project. `find` searches 12k+ React/shadcn components, themes, templates, real landing-page sections and logos and fetches code; `show` puts a few options in front of the user; `check` reviews UI code against one shared design rule set. Trigger for \"find a pricing section\", \"how do others do this\", \"show me options\", \"draw this on a canvas\", \"show me variants\", \"review this UI\", \"add a logo\", \"найди компонент на 21st\", \"покажи варианты\", \"нарисуй на канвасе\", \"проверь UI\", or when a project has a `components.json` and nobody has looked for a reference yet."
  },
  {
   "name": "21st-design-sync",
@@ -22,7 +17,7 @@
  {
   "name": "21st-video",
   "source": "https://github.com/21st-dev/skill",
-  "description": "Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools (started through `create`). Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. Use when the user asks for a video, says \"make a launch video for this repo\", \"edit this video\", or points to a selected layer in the 21st video editor. Requires the 21st MCP server."
+  "description": "Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. Use when the user asks for a video, says \"make a launch video for this repo\", \"edit this video\", or points to a selected layer in the 21st video editor. Requires the 21st MCP server."
  },
  {
   "name": "animate",
