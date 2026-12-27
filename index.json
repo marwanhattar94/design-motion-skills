@@ -20,19 +20,9 @@
   "description": "Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer visual variants, and export the result. Use when the user asks for a video, says \"make a launch video for this repo\", \"edit this video\", or points to a selected layer in the 21st video editor. Requires the 21st MCP server."
  },
  {
-  "name": "animate",
-  "source": "https://github.com/emilkowalski/skills",
-  "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations."
- },
- {
   "name": "animate-expo",
   "source": "https://github.com/emilkowalski/skills",
-  "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
- },
- {
-  "name": "animation-performance",
-  "source": "https://github.com/emilkowalski/skills",
-  "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when deciding between CSS and JS animation on performance grounds; or when reaching for `will-change` or GPU layers. For choosing easing, duration, or whether to animate at all use animate; for reviewing motion as a whole use review-animations."
+  "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `emil-design-eng`."
  },
  {
   "name": "animation-vocabulary",
@@ -57,7 +47,7 @@
  {
   "name": "break-ui",
   "source": "https://github.com/emilkowalski/skills",
-  "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations."
+  "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use improve-animations."
  },
  {
   "name": "captions-overlay",
@@ -97,7 +87,7 @@
  {
   "name": "emil-design-eng",
   "source": "https://github.com/emilkowalski/skills",
-  "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions vs keyframes, clip-path techniques, drag details) and no narrower skill fits."
+  "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a popover, dropdown, tooltip, modal, toast, button, or card, or when asked what would make a component or page feel better. For React Native use animate-expo."
  },
  {
   "name": "figma",
@@ -105,14 +95,9 @@
   "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask."
  },
  {
-  "name": "find-animation-opportunities",
-  "source": "https://github.com/emilkowalski/skills",
-  "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing animations, use improve-animations or review-animations instead."
- },
- {
   "name": "fix-layout-shift",
   "source": "https://github.com/emilkowalski/skills",
-  "description": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the cache disabled at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video of every fix. Use when asked to find, audit, or fix layout shift, CLS, jumping or jumpy content, janky loading, \"the button moved when I clicked\", or flicker on load. For motion that feels wrong use review-animations; for dropped frames use animation-performance."
+  "description": "Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number updates, a label change that pushes its neighbors. Use for any layout shift, CLS, or jumpy content, even in a small snippet, and for flicker on load. For a whole app, it loads every page on a slow connection at mobile and desktop widths, records each shift with the elements that moved, fixes the cause instead of the symptom, and records a before/after video. For motion that feels wrong or drops frames use improve-animations."
  },
  {
   "name": "gestures",
@@ -182,12 +167,7 @@
  {
   "name": "improve-animations",
   "source": "https://github.com/emilkowalski/skills",
-  "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to \"improve the animations\", \"audit the motion\", \"make this app feel better\", or wants a roadmap of animation fixes rather than a review of a single diff."
- },
- {
-  "name": "interrupt-ui",
-  "source": "https://github.com/emilkowalski/skills",
-  "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations."
+  "description": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if interrupted, when there's too much animation, or to find what should animate and doesn't. For building one new animation use emil-design-eng."
  },
  {
   "name": "learn-taste",
@@ -212,7 +192,7 @@
  {
   "name": "mobile-native",
   "source": "https://github.com/emilkowalski/skills",
-  "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo."
+  "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use emil-design-eng; for React Native use animate-expo."
  },
  {
   "name": "motion-doctrine",
@@ -260,19 +240,9 @@
   "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool."
  },
  {
-  "name": "remove-animations",
-  "source": "https://github.com/emilkowalski/skills",
-  "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations."
- },
- {
   "name": "reverse-any-video",
   "source": "https://github.com/heygen-com/hyperframes",
   "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」."
- },
- {
-  "name": "review-animations",
-  "source": "https://github.com/emilkowalski/skills",
-  "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned."
  },
  {
   "name": "seam-craft",
