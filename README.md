@@ -65,7 +65,7 @@ Run `/plugin marketplace update` to pull new versions.
 
 | Skill | Use it for |
 |---|---|
-| `21st` | Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, keep a project's Taste, and set a project up with `21… |
+| `21st` | Use for anything with 21st: find real UI with its code, show options to pick from, draw screens and flows on a canvas the user can open and comment on, check UI code, read and keep the user's Taste, and set a project up … |
 | `21st-design-sync` | Look at the current project's design (its shadcn / Tailwind CSS variables and color tokens) and publish it to the 21st.dev community as a shareable theme, using `21st publish-theme`. Use when the user says "publish my th… |
 | `21st-registry` | Publish your own work to 21st.dev and manage it from the terminal with the `21st` CLI (`@21st-dev/cli`): publish a React component to a team library, publish a CSS theme or a template listing, edit / unpublish / delete y… |
 | `21st-video` | Create and edit a product, launch, demo, or social video from the current project with 21st video MCP tools. Open the editable project alongside the chat, apply small revision-aware edits, check rendered frames, offer vi… |
